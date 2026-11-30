@@ -28,7 +28,8 @@ export const Footer = () => {
               <a href="#experience" className="text-gray-400 hover:text-accent-cyan transition-colors text-sm sm:text-base">Experience</a>
               <a href="#sample-work" className="text-gray-400 hover:text-accent-cyan transition-colors text-sm sm:text-base">Sample Work</a>
               <a 
-                href="https://docs.google.com/document/d/1cGflsNbM7useAucWQay3eu_wEub9jj71pMHM5a9l-RY/edit?usp=sharing"
+                href={`${import.meta.env.BASE_URL}/resume.pdf`}
+                download="Deian-Radev-Resume.pdf"
                 className="text-gray-400 hover:text-accent-cyan transition-colors text-sm sm:text-base"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -74,7 +75,6 @@ export const Footer = () => {
         <div className="pt-8 border-t border-primary-700/50">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-xs sm:text-sm text-gray-400">
             <p>© {new Date().getFullYear()} Deian Radev. All rights reserved.</p>
-            <p>Built with React & Tailwind CSS</p>
           </div>
         </div>
       </div>

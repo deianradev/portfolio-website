@@ -6,8 +6,8 @@ const capabilities = [
     icon: "Layout", // Lucide icon name
     title: "Interactive Dashboards",
     description: "Crafting responsive dashboards that work seamlessly across all devices",
-    skills: ["Angular", "React", "Performance Optimization", "Mobile-First Design"],
-    highlight: "40% faster load times in latest projects"
+    skills: ["Angular", "Performance Optimization", "Mobile-First Design"],
+    highlight: "Lazy-loaded dashboard routes and deferred charts until they were on screen"
   },
   {
     id: "core-tech",
@@ -23,14 +23,14 @@ const capabilities = [
     title: "Frontend Architecture",
     description: "Designing scalable frontend applications with best practices",
     skills: ["System Design", "Component Architecture", "State Management", "Testing"],
-    highlight: "Reduced technical debt by 60% in previous projects"
+    highlight: "Replaced copied page logic with shared components and tests on the flows that kept breaking"
   },
   {
     id: "backend",
     icon: "Server", // Lucide icon name
     title: "API Development",
-    description: "Creating efficient backend services with Node.js",
-    skills: ["Node.js", "RESTful APIs", "Express", "API Integration"],
+    description: "Creating efficient backend services with Java & Spring Boot",
+    skills: ["Java", "Spring Boot", "RESTful APIs", "API Integration"],
     highlight: "Built APIs serving 100K+ daily requests"
   }
 ];
