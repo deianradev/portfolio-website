@@ -15,15 +15,20 @@ export function Hero() {
               <span className="text-white">Deian Radev</span>
             </h1>
             
-            <p className="text-2xl md:text-3xl text-gray-400 mb-8">
-              Frontend Developer specializing in 
-              <span className="relative inline-block ml-2">
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent-cyan via-accent-purple to-accent-pink animate-gradient-x">
-                  Angular and React
+            <div className="mb-8 space-y-3">
+              <p className="text-2xl md:text-3xl text-gray-400">
+                Senior Frontend Developer specializing in 
+                <span className="relative inline-block ml-2">
+                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent-cyan via-accent-purple to-accent-pink animate-gradient-x">
+                    Angular
+                  </span>
+                  <span className="absolute inset-0 bg-gradient-to-r from-accent-cyan via-accent-purple to-accent-pink blur-3xl opacity-20 animate-pulse"></span>
                 </span>
-                <span className="absolute inset-0 bg-gradient-to-r from-accent-cyan via-accent-purple to-accent-pink blur-3xl opacity-20 animate-pulse"></span>
-              </span>
-            </p>
+              </p>
+              <p className="text-lg md:text-xl text-gray-500">
+                Experience in Java/Spring Boot
+              </p>
+            </div>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
               <a 
@@ -38,7 +43,8 @@ export function Hero() {
                 </span>
               </a>
               <a 
-                href="https://docs.google.com/document/d/1cGflsNbM7useAucWQay3eu_wEub9jj71pMHM5a9l-RY/edit?usp=sharing" 
+                href={`${import.meta.env.BASE_URL}/resume.pdf`}
+                download="Deian-Radev-Resume.pdf" 
                 className="group border border-accent-purple text-accent-purple hover:bg-accent-purple hover:text-white px-8 py-3 rounded-full transition-all duration-300"
                 target="_blank"
                 rel="noopener noreferrer"

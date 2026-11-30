@@ -1,7 +1,7 @@
 import { Code2, Layout, Sparkles } from 'lucide-react';
 
 export function About() {
-  const yearsOfExperience = new Date().getFullYear() - 2009;
+  const yearsOfExperience = new Date().getFullYear() - 2008;
   
   return (
     <section id="about" className="py-24 bg-primary-900/50 relative overflow-hidden border-b border-primary-700/50">
@@ -23,7 +23,7 @@ export function About() {
           </div>
 
           <p className="text-lg leading-relaxed">
-            I'm a passionate Frontend Developer with expertise in crafting exceptional web experiences. Specializing in Angular and React, I transform complex requirements into elegant, user-friendly solutions.
+            I'm a passionate Frontend Developer with expertise in crafting exceptional web experiences. Specializing in Angular, I transform complex requirements into elegant, user-friendly solutions.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 py-8">
